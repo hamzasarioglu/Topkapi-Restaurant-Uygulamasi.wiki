@@ -1,5 +1,6 @@
 Welcome to the Topkapi-Restaurant-Uygulamasi wiki!
 
+![WhatsApp Image 2025-06-19 at 23 26 10](https://github.com/user-attachments/assets/ad29cf91-a155-4411-94ff-0f90bb3c7152)
 
 ![1750292145811](https://github.com/user-attachments/assets/7854ebd8-d270-4294-9945-030974318395)
 ![1750292145848](https://github.com/user-attachments/assets/ee97df70-229c-48ef-b8a8-00bd1e10046e)
